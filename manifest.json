@@ -1,0 +1,39 @@
+{
+  "name": "ند! إكسبريس",
+  "short_name": "ندا إكسبريس",
+  "description": "متابعة الطيارين لايف — نظام إدارة الفروع والتشغيل",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#3B82F6",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "assets/export/projects/8fa18777-f8ba-4569-b373-8f1e32f641b1/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/export/projects/8fa18777-f8ba-4569-b373-8f1e32f641b1/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/export/projects/8fa18777-f8ba-4569-b373-8f1e32f641b1/maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/export/projects/8fa18777-f8ba-4569-b373-8f1e32f641b1/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
