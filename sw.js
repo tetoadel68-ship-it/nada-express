@@ -9,7 +9,7 @@
  * Bump MARK with every publish: it is the cache name, so a new mark replaces
  * the old cache instead of serving the previous build.
  */
-const MARK = 'nada-2026-12-16-04'
+const MARK = 'nada-2026-12-16-05'
 const CACHE = 'nada-' + MARK
 const SCOPE = self.registration.scope
 
